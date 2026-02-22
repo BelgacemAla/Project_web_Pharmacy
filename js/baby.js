@@ -20,7 +20,7 @@ let products = [
         id: 1,
         name: 'joué',
         image: '1--.jpg',
-        price: 150 
+        price: 150
     },
     {
         id:2,
@@ -117,7 +117,7 @@ function initApp(){
         newDiv.innerHTML = `
           <img  src="/assets/${value.image}"/>
           <div class="title">${value.name}</div>
-          <div class="price">${value.price.toLocaleString()}</div>
+          <div class="price">${value.price.toLocaleString()+"€"}</div>
           <button onclick="addToCard(${key})">Add to cart</button>
           `;
           list.appendChild(newDiv);

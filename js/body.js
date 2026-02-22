@@ -164,7 +164,7 @@ function reloadCard(){
             newDiv.innerHTML=`
                 <div><img src="/assets/${value.image}"/></div> 
                 <div>${value.name} </div>
-                <div>${value.price.toLocaleString()}</div>  
+                <div>${value.price.toLocaleString()+"€"}</div>  
                 
                 <div>
                     <button onclick="changeQuantity(${key} , ${value.quantity - 1})"> - </button>

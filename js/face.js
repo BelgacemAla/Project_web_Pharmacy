@@ -161,9 +161,9 @@ function reloadCard(){
         if(value != null){
             let newDiv = document.createElement('li');
             newDiv.innerHTML=`
-                <div><img src="./${value.image}"/></div> 
+                <div><img src="/assets/${value.image}"/></div> 
                 <div>${value.name} </div>
-                <div>${value.price.toLocaleString()}</div>  
+                <div>${value.price.toLocaleString()+"€"}</div>  
                 
                 <div>
                     <button onclick="changeQuantity(${key} , ${value.quantity - 1})"> - </button>
